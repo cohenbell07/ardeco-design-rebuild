@@ -1,0 +1,14 @@
+node_modules
+.next
+.vercel
+out
+.env*.local
+.DS_Store
+*.tsbuildinfo
+preview-screenshots
+
+# Internal artifacts — not for public repo
+/brand
+/mockups
+/design-brief.md
+/deploy.json

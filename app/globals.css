@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@theme {
+  /* Navy — primary brand (extracted from ardecocanada.com) */
+  --color-ardeco-50: #eef3f8;
+  --color-ardeco-100: #d4dfeb;
+  --color-ardeco-200: #aabfd5;
+  --color-ardeco-300: #7898ba;
+  --color-ardeco-400: #4d75a0;
+  --color-ardeco-500: #2e5882;
+  --color-ardeco-600: #1f476d;
+  --color-ardeco-700: #15385a;
+  --color-ardeco-800: #002C52;
+  --color-ardeco-900: #001f3d;
+  --color-ardeco-950: #000d1f;
+
+  /* Bone — warm off-white surface */
+  --color-bone-50: #fbf9f4;
+  --color-bone-100: #f4efe7;
+  --color-bone-200: #e8e0d2;
+  --color-bone-300: #d8cdb6;
+
+  /* Taupe — warm accent (replaces the existing site's yellow) */
+  --color-taupe-300: #c8a987;
+  --color-taupe-400: #b89066;
+  --color-taupe-500: #8a6a3c;
+  --color-taupe-600: #6a4f29;
+
+  /* Stone — warm neutrals */
+  --color-stone-50: #fafaf9;
+  --color-stone-100: #f5f5f4;
+  --color-stone-200: #e7e5e4;
+  --color-stone-300: #d6d3d1;
+  --color-stone-400: #a8a29e;
+  --color-stone-500: #78716c;
+  --color-stone-600: #57534e;
+  --color-stone-700: #44403c;
+  --color-stone-800: #292524;
+  --color-stone-900: #1c1917;
+
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  background: var(--color-bone-50);
+  overscroll-behavior-y: none;
+}
+
+body {
+  background: var(--color-bone-50);
+  color: var(--color-stone-900);
+  font-family: var(--font-sans);
+}
+
+main {
+  overflow-x: clip;
+}
+
+.display {
+  font-family: var(--font-display);
+  font-feature-settings: "ss01";
+  letter-spacing: -0.02em;
+}
+
+.container-x {
+  width: 100%;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
+}
+@media (min-width: 1024px) {
+  .container-x {
+    padding-inline: 2rem;
+  }
+}
+
+/* Subtle grain — used over hero photo for richness */
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 3px 3px;
+  pointer-events: none;
+}
